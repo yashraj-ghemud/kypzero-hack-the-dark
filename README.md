@@ -1,3 +1,5 @@
+![Ceiling lights go out one by one over thirteen still figures while a giant red eye looks around](.github/readme-assets/hero.svg)
+
 # KYPZERO — Hack The Dark
 
 A cinematic, story-driven 3D horror website for running hackathons.
